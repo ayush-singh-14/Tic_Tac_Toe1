@@ -1,0 +1,87 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --dark: #0d0630;
+  --mid: #384e77;
+  --light: #8bbeb2;
+  --accent: #e6f9af;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--dark);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Container */
+.container {
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+}
+
+/* Board */
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin: 20px 0;
+}
+
+/* Boxes */
+.box {
+  aspect-ratio: 1/1;
+  font-size: 2rem;
+  border-radius: 10px;
+  background: var(--light);
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.box:hover {
+  transform: scale(1.05);
+}
+
+/* Buttons */
+.btn {
+  padding: 10px 20px;
+  border-radius: 8px;
+  background: var(--mid);
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+/* Message */
+.msgContainer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(13, 6, 48, 0.95);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.hide {
+  display: none;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .box {
+    font-size: 1.5rem;
+  }
+}
